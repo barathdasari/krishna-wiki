@@ -1,0 +1,12 @@
+const chapters = [
+  ["The prophecy","A wedding journey becomes a prison story.","Bhagavata Purana 10.1","prophecy-and-imprisonment"],
+  ["The seventh child","The transfer of the pregnancy and Balarama's arrival.","Bhagavata Purana 10.2","the-seventh-child"],
+  ["The birth","The four-armed revelation and the infant form.","Bhagavata Purana 10.3","birth-in-the-prison"],
+  ["Across the river","Vasudeva's journey to Gokula and the child exchange.","Bhagavata Purana 10.3–4","crossing-the-yamuna"],
+  ["Nanda's celebration","A village welcomes the child in joy.","Bhagavata Purana 10.5","nandotsava"],
+  ["Putana","A false nurse enters the nursery.","Bhagavata Purana 10.6","putana"],
+  ["The cosmic mouth","Yashoda glimpses the universe within her child.","Bhagavata Purana 10.8","yashoda-universal-form"],
+  ["Damodara","The immeasurable child allows himself to be bound.","Bhagavata Purana 10.9","damodara"],
+  ["The twin trees","Nalakuvara and Manigriva are released.","Bhagavata Purana 10.10","twin-arjuna-trees"]
+];
+export default function BiographyPage(){return <main className="subpage"><a className="back" href="/">← KRISHNA ARCHIVE</a><header className="subhero"><div className="eyebrow">The complete life · Part I</div><h1>Born in chains.<br/><em>Raised in wonder.</em></h1><p>Before the charioteer, the king and the teacher, there was a child carried through the night into a village that would come to love him. Begin with the earliest narrative arc, following the Bhagavata Purana while keeping parallel traditions in view.</p><div className="source-chip">PRIMARY SPINE · BHAGAVATA PURANA 10.1–10.10</div></header><section className="chapter-list"><div className="eyebrow">The first movements</div><h2>Mathura to Gokula</h2>{chapters.map(([title,desc,source,id],i)=><article className="chapter" key={id}><div className="chapter-no">{String(i+1).padStart(2,"0")}</div><div><h3>{title}</h3><p>{desc}</p><small>{source}</small></div><span className="arrow">↗</span></article>)}</section><aside className="editor-note"><strong>Reading note</strong><p>This sequence follows the Bhagavata's narrative order. The Harivamsha and Vishnu Purana preserve parallel accounts; their details and ordering will be compared on the individual story pages rather than silently harmonised.</p></aside></main>}
