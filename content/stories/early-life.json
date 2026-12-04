@@ -476,5 +476,71 @@
     ],
     "confidenceNote": "The narrative is well-attested in Bhagavata Purana 10.15.20–36. Specific modern identifications of Talavana and allegorical readings of Dhenuka require separate sourcing.",
     "status": "research"
+  },
+  {
+    "id": "pralambasura",
+    "title": "Pralambasura and the Game at Bhandiraka",
+    "subtitle": "A disguised stranger enters the cowherd game; Balarama reveals his strength",
+    "lifeStage": "Vrindavan",
+    "summary": "Pralamba disguises himself as a cowherd boy and joins Krishna and Balarama's game. He carries Balarama away, reveals his demonic form, and is killed by Balarama.",
+    "narrative": [
+      "The Bhagavata opens the episode with the pastoral beauty of Vrindavan in summer. Krishna, Balarama and the cowherd boys tend their cattle, decorate themselves with forest flowers and play together.",
+      "Pralamba, a demon intent on abducting Krishna and Balarama, enters the group disguised as a cowherd boy. Krishna recognises him but acts as though he accepts the stranger as a companion.",
+      "Krishna proposes a team game. The boys choose Krishna and Balarama as leaders, and the game includes the losing players carrying the winners. Balarama's team wins. Krishna carries Shridama, Bhadrasena carries Vrishabha, and Pralamba carries Balarama.",
+      "Pralamba carries Balarama away instead of returning to the agreed destination. His disguise falls away and he assumes a gigantic demonic form. Balarama recognises the danger and strikes Pralamba on the head with his fist, killing him.",
+      "The cowherd boys celebrate Balarama's victory, embrace him and praise him. The gods also rejoice and shower flowers."
+    ],
+    "primarySources": [
+      {
+        "id": "bhagavata-10-18",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 18, especially verses 17–32",
+        "sourceClass": "primary",
+        "url": "https://vedabase.io/en/library/sb/10/18/"
+      },
+      {
+        "id": "vishnu-purana-5-9",
+        "title": "Vishnu Purana",
+        "section": "Book 5, chapter 9",
+        "sourceClass": "parallel"
+      }
+    ],
+    "parallelSources": [
+      {
+        "id": "harivamsha-vishnu-parva-58",
+        "title": "Harivamsha",
+        "section": "Vishnu-parvan, chapter 58 in one cited arrangement; numbering varies by edition",
+        "sourceClass": "parallel"
+      }
+    ],
+    "interpretiveNotes": [
+      "Balarama, not Krishna, kills Pralamba. Keep the agency explicit in the story title, summary and character links.",
+      "The Bhagavata describes the team game and Balarama's victory but does not include the same explicit cosmic reminder found in the Vishnu Purana account.",
+      "In the Vishnu Purana's version, Krishna reminds Balarama of his cosmic identity and shared divine origin before Balarama kills Pralamba. Present this as a version-specific detail, not as dialogue shared by all sources.",
+      "Krishna carrying Shridama after losing the game is a useful detail that shows his participation in the boys' ordinary friendship and play.",
+      "Later symbolic readings of Pralamba as hypocrisy or false friendship should be labelled as commentary rather than the explicit meaning stated by the Bhagavata."
+    ],
+    "people": [
+      "krishna",
+      "balarama",
+      "pralambasura",
+      "shridama",
+      "vrishabha",
+      "bhadrasena",
+      "cowherd-boys"
+    ],
+    "places": [
+      "vrindavan",
+      "bhandiraka"
+    ],
+    "themes": [
+      "balarama",
+      "friendship",
+      "deception",
+      "divine-identity",
+      "pastoral-life"
+    ],
+    "confidenceNote": "The Bhagavata account is Canto 10, chapter 18. The cosmic reminder from Krishna belongs to the Vishnu Purana's parallel telling and must not be silently merged into the Bhagavata narrative.",
+    "status": "research"
   }
 ]
