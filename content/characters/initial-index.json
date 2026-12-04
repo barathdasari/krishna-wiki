@@ -1,0 +1,33 @@
+[
+  {
+    "id":"krishna",
+    "name":"Krishna",
+    "epithet":"Vasudeva · Govinda · Madhava",
+    "role":"Central figure; Yadava leader, charioteer, teacher and divine beloved",
+    "overview":"Krishna appears in overlapping roles across the epic and Puranic traditions: child of the cowherd world, prince of the Yadavas, strategist in the Mahabharata, teacher of the Bhagavad Gita and object of intense devotional love.",
+    "relationships":[
+      {"characterId":"radha","relation":"Beloved in later devotional traditions; textual identification varies by source"},
+      {"characterId":"balarama","relation":"Elder brother"},
+      {"characterId":"rukmini","relation":"Principal queen in the Dwaraka narratives"},
+      {"characterId":"arjuna","relation":"Friend, kinsman and charioteer"},
+      {"characterId":"uddhava","relation":"Friend and confidant"}
+    ],
+    "sourceTrail":[
+      {"id":"mahabharata","title":"Mahabharata","section":"Multiple parvas, especially Udyoga, Bhishma and Mausala","sourceClass":"primary"},
+      {"id":"bhagavata","title":"Bhagavata Purana","section":"Primarily Cantos 10–11","sourceClass":"primary"},
+      {"id":"harivamsha","title":"Harivamsha","section":"Vishnu-parvan and related sections","sourceClass":"parallel"}
+    ]
+  },
+  {
+    "id":"radha",
+    "name":"Radha",
+    "role":"Beloved and central devotional figure in later Krishna traditions",
+    "overview":"Radha is the pre-eminent beloved in major Krishna-bhakti traditions, especially in later Sanskrit and vernacular devotional literature. Her relationship with Krishna becomes a profound theological language for longing, union and divine love.",
+    "relationships":[{"characterId":"krishna","relation":"Beloved; theological interpretations differ across traditions"}],
+    "sourceTrail":[
+      {"id":"gita-govinda","title":"Gita Govinda","section":"Twelfth-century Sanskrit lyric drama by Jayadeva","sourceClass":"devotional"},
+      {"id":"bhagavata-10-30","title":"Bhagavata Purana","section":"Canto 10, chapter 30; unnamed gopi episode in the narrative","sourceClass":"primary"}
+    ],
+    "textualCaution":"The Bhagavata Purana's Rasa narrative does not explicitly name Radha. Later commentators and devotional traditions identify the especially favoured unnamed gopi with Radha. This archive will explain that interpretive history rather than retroactively inserting her name into the earlier text."
+  }
+]
