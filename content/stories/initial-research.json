@@ -1,0 +1,76 @@
+[
+  {
+    "id":"brahma-vimohana",
+    "title":"When Brahma Lost His Bearings",
+    "subtitle":"The creator discovers the limits of cosmic knowledge",
+    "lifeStage":"Vrindavan",
+    "summary":"Brahma hides the cowherd boys and calves to test the mysterious child. Krishna becomes each one, sustaining the lives Brahma has interrupted.",
+    "narrative":[
+      "The episode begins with a bewilderment that is as much philosophical as miraculous: Brahma cannot reconcile the village child before him with the reality he has glimpsed. He takes the boys and calves away, expecting to expose a mystery.",
+      "Krishna does not answer by abandoning the village or staging a contest. He becomes every missing boy and calf. For the families and cows, nothing has been lost; for Brahma, the world has become impossible to read.",
+      "When Brahma returns, he encounters forms of divine majesty beyond his comprehension. His eventual prayer is a confession that intellectual reach and spiritual recognition are not the same thing."
+    ],
+    "primarySources":[{"id":"bhagavata-10-13","title":"Bhagavata Purana","section":"Canto 10, chapters 13–14","sourceClass":"primary"}],
+    "interpretiveNotes":["The episode juxtaposes intimate pastoral life with cosmic divinity; neither dimension cancels the other.","The narrative should not be reduced to a simple lesson that scholarship is useless. Brahma's failure is a failure of pride and perspective, not of inquiry itself."],
+    "people":["krishna","brahma","cowherd-boys","gopas"],
+    "places":["vrindavan"],
+    "themes":["divinity","humility","knowledge","intimacy"],
+    "status":"research"
+  },
+  {
+    "id":"uddhava-in-vraja",
+    "title":"The Messenger Who Became a Student",
+    "subtitle":"Uddhava carries a message to Vrindavan and encounters a love he cannot measure",
+    "lifeStage":"Vrindavan",
+    "summary":"Krishna sends Uddhava to comfort Nanda, Yashoda and the gopis. The visit becomes an education in remembrance and devotion.",
+    "narrative":[
+      "Uddhava arrives with the confidence of a trusted companion and a message from Krishna. He expects to console those who are separated from their beloved.",
+      "But the people of Vraja do not experience absence as a clean philosophical problem. Nanda and Yashoda remember the child they raised; the gopis speak from a grief that moves between tenderness, irony, accusation and unbroken remembrance.",
+      "The bee-song, often called the Bhramara-gita, is not a tidy speech. Its shifting voice gives the separation its emotional and theological force. Uddhava leaves with a changed understanding of devotion."
+    ],
+    "primarySources":[{"id":"bhagavata-10-46-47","title":"Bhagavata Purana","section":"Canto 10, chapters 46–47","sourceClass":"primary"}],
+    "interpretiveNotes":["The Bhramara-gita is voiced through the emotional turbulence of separation; avoid presenting it as a single uncomplicated declaration.","Later Radha-centred readings identify the principal speaker with Radha, but the Bhagavata's narrative should be described on its own terms before explaining that interpretive tradition."],
+    "people":["krishna","uddhava","radha","gopis","nanda","yashoda"],
+    "places":["vrindavan"],
+    "themes":["viraha","bhakti","memory","devotion"],
+    "confidenceNote":"The Bhagavata names the gopis collectively in this episode; identifying the principal speaker specifically as Radha belongs to later interpretive traditions.",
+    "status":"research"
+  },
+  {
+    "id":"rukmini-letter",
+    "title":"The Letter from Vidarbha",
+    "subtitle":"Rukmini makes her choice and asks Krishna to act",
+    "lifeStage":"Dwaraka",
+    "summary":"Rukmini sends a Brahmin messenger to Krishna, explaining her choice and the plan by which he can take her away before the unwanted marriage.",
+    "narrative":[
+      "Rukmini is not merely the prize at the end of a rescue. She initiates the decisive action: she chooses Krishna, sends a trusted messenger and gives him the practical details of the moment when she will be accessible.",
+      "Her letter combines theological praise with political urgency. The marriage arranged by her family is not the marriage she wants, and the text gives her a voice in shaping the outcome.",
+      "Krishna responds by travelling to Vidarbha. The episode should be read both as a dramatic marriage narrative and as a portrait of Rukmini's resolve."
+    ],
+    "primarySources":[{"id":"bhagavata-10-52-54","title":"Bhagavata Purana","section":"Canto 10, chapters 52–54","sourceClass":"primary"}],
+    "parallelSources":[{"id":"harivamsha-rukmini","title":"Harivamsha","section":"Rukmini-harana narrative; section numbering varies by edition","sourceClass":"parallel"}],
+    "interpretiveNotes":["Preserve Rukmini's agency: she selects Krishna and authors the plan rather than simply being carried off without prior consent.","Compare the Bhagavata and Harivamsha accounts before presenting one harmonised chronology."],
+    "people":["krishna","rukmini","bhishmaka","rukmi"],
+    "places":["vidarbha","kundinapura"],
+    "themes":["agency","marriage","devotion","diplomacy"],
+    "status":"research"
+  },
+  {
+    "id":"sudama-visit",
+    "title":"The Friend at the Door",
+    "subtitle":"A handful of flattened rice and a friendship beyond status",
+    "lifeStage":"Dwaraka",
+    "summary":"Sudama visits Krishna in Dwaraka carrying a humble gift. Krishna welcomes him with extraordinary affection; Sudama leaves without having asked for wealth.",
+    "narrative":[
+      "The visit begins not in a palace but in a household under strain. Sudama's wife urges him to visit his old friend, and the gift he carries is modest flattened rice.",
+      "Krishna receives him with an intimacy that unsettles the court's expectations. The king serves the guest; the old friendship is not measured by wealth, rank or the elegance of the offering.",
+      "Sudama does not make a direct request for riches. The story's emotional centre is the recognition between friends, while the transformation of Sudama's circumstances is narrated as grace rather than a negotiated reward."
+    ],
+    "primarySources":[{"id":"bhagavata-10-80-81","title":"Bhagavata Purana","section":"Canto 10, chapters 80–81","sourceClass":"primary"}],
+    "interpretiveNotes":["Do not confuse Sudama, Krishna's impoverished Brahmin friend, with Sridama, a cowherd companion from the Vraja narratives.","Avoid turning the episode into a transactional formula that gifts to God guarantee material wealth."],
+    "people":["krishna","sudama"],
+    "places":["dwaraka","sandeepani-ashrama"],
+    "themes":["friendship","humility","grace","hospitality"],
+    "status":"research"
+  }
+]
