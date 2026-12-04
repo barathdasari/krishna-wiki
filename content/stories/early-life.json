@@ -659,5 +659,71 @@
     ],
     "confidenceNote": "The full twenty-verse Venu-gita is Bhagavata Purana 10.21. The narrative and its imagery are directly grounded in that chapter. Radha is not named in the chapter; identifying the unnamed beloved or the Pulinda verse specifically with Radha belongs to later interpretive traditions and must be attributed.",
     "status": "research"
+  },
+  {
+    "id": "katyayani-vrata-garments",
+    "title": "The Katyayani Vow and the Stolen Garments",
+    "subtitle": "A month of prayer on the Yamuna, and a promise of future union",
+    "lifeStage": "Vrindavan",
+    "summary": "The unmarried girls of Nanda’s Vraja observe a month-long vow to goddess Katyayani, praying that Krishna become their husband. On the final narrated river outing, Krishna takes their garments and calls them from the water; after they comply with his demand to bow, he returns their clothes and promises that their longing will be fulfilled in the coming autumn nights.",
+    "narrative": [
+      "In the first month of the Hemanta season, the unmarried girls of Nanda’s Vraja undertake a vow to Katyayani. They eat havisya, simple unseasoned ritual food, rise before dawn and bathe in the Yamuna. On the riverbank they shape an image of the goddess from sand and worship her with fragrant substances, garlands, incense, lamps, leaves, fruits and grains.",
+      "Each girl repeats the prayer: “O Katyayani, O great power, O great yogini, O supreme ruler, please make Nanda-gopa’s son my husband.” The chapter also calls the goddess Bhadrakali, while its earlier verses refer to an image of Devi and address Katyayani. For a month the girls keep the vow with their minds fixed on Krishna. They wake one another by name, hold hands and sing his praises as they walk to the Kalindi.",
+      "One day, while the girls are bathing and singing of Krishna, they leave their garments on the bank as they have done before. Krishna arrives with his young companions, gathers the clothes and climbs a kadamba tree. Laughing with the boys, he calls to the girls and tells them to come out of the water and collect their garments. The girls remain submerged to their necks, embarrassed and shivering in the cold. They ask him not to act unjustly, remind him that he is Nanda’s respected son, and plead for their clothes. They say they are his servants, but also appeal to his knowledge of dharma and threaten to report the matter to the king.",
+      "Krishna refuses to return the garments unless they come out and take them. The girls eventually emerge, covering their private parts with their hands. The text does not conceal their embarrassment: Krishna sees their distress, places the clothes on his shoulder and tells them that bathing naked while observing a vow is an offence against the gods. He instructs them to offer obeisance with joined palms raised above their heads. They comply, understanding this as the completion of their vow, and Krishna returns their garments.",
+      "The chapter then describes the girls as deeply attached to Krishna and reluctant to leave. Krishna tells them that he knows their austerity was undertaken to worship him, approves their intention and assures them it will be fulfilled. He compares their fixed desire to seeds that have been roasted and therefore cannot sprout again, presenting their longing for him as something that will not return them to ordinary material desire. He sends them home, saying that they will enjoy his company during the coming autumn nights. They return to Vraja with difficulty, absorbed in thoughts of his feet."
+    ],
+    "primarySources": [
+      {
+        "id": "bhagavata-10-22",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 22, verses 1–28",
+        "sourceClass": "primary",
+        "url": "https://vedabase.io/en/library/sb/10/22/"
+      },
+      {
+        "id": "bhagavata-10-22-sanskrit",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 22; Sanskrit text",
+        "sourceClass": "primary",
+        "url": "https://www.wisdomlib.org/hinduism/book/bhagavata-purana-sanskrit/d/doc1249060.html"
+      }
+    ],
+    "parallelSources": [],
+    "interpretiveNotes": [
+      "The Katyayani-vrata and garment episode is not found in the Harivamsha or Vishnu Purana accounts cited in the comparative note accompanying G. V. Tagare’s Bhagavata translation. Do not invent a parallel version or describe the episode as common to all early Krishna narratives; present it as a distinctive Bhagavata episode unless another specific source is established.",
+      "The text uses several goddess names in close succession: Devi in the description of the image, Katyayani in the mantra, and Bhadrakali in the account of the month-long worship. Preserve this wording. Explanations of how these names relate belong to theological interpretation and should be attributed to a named tradition or commentator.",
+      "The mantra is phrased individually: each girl asks that Nanda-gopa’s son become her husband. The chapter presents the girls collectively undertaking the vow, but it does not name Radha or single out one girl as its leader. Do not insert Radha into the primary narrative.",
+      "The text calls the participants kumarikas or unmarried maidens but gives no exact ages. Avoid assigning a specific age range or presenting them as either young children or adults on the basis of this chapter alone.",
+      "The garment-taking scene includes a clear asymmetry of power and a coerced demand: Krishna takes the clothes, the girls ask for their return, and they emerge only after he refuses. Verse 22 explicitly recalls that they were deceived, deprived of modesty, ridiculed and made to act like puppets, even while describing their lack of resentment and joy in his company. Devotional readings frame the episode as divine play and the culmination of their vow; that framing should be identified as the text’s theological perspective, not used to erase what happens in the scene. A modern ethical reading may find the exposure and pressure troubling.",
+      "The verse in which the girls threaten to report Krishna refers to the king without naming him in the Sanskrit verse. Some translations or explanatory notes identify the figure differently. Avoid asserting that they specifically threaten to tell Kamsa; the local Vraja context and translation choices should be made explicit if the issue is discussed.",
+      "The text does not say that the girls are immediately married to Krishna. Verses 25–28 promise fulfilment in the coming autumn nights, looking ahead to the later rasa narrative. Keep this promise distinct from a literal wedding or a claim that the girls become his legal spouses.",
+      "The roasted-seed comparison in verse 26 is the chapter’s own theological argument: desire fixed on Krishna is transformed and does not germinate as ordinary material desire. Later schools explain this through their own doctrines of bhakti and rasa; attribute those elaborations rather than inserting them into the narrative.",
+      "Some translations and commentarial recensions report additional explanatory half-verses around the obeisance sequence. The dossier follows the commonly presented 38-verse chapter text and should not silently combine variant or commentary material with its base narrative.",
+      "The chapter continues after verse 28 with Krishna’s praise of trees and their service to others (10.22.29–37), then moves into the boys’ hunger and the next episode. That tree discourse is a distinct teaching passage and should not be folded into the garments story."
+    ],
+    "people": [
+      "krishna",
+      "gopis",
+      "nanda",
+      "cowherd-boys",
+      "katyayani"
+    ],
+    "places": [
+      "vrindavan",
+      "vraja",
+      "yamuna",
+      "kalindi"
+    ],
+    "themes": [
+      "katyayani-vrata",
+      "devotion",
+      "longing",
+      "divine-play",
+      "dharma",
+      "gopis"
+    ],
+    "confidenceNote": "The vow and garment episode are directly narrated in Bhagavata Purana 10.22.1–28. The cited comparative translation notes that the episode is absent from the Harivamsha and Vishnu Purana. Exact ages are unspecified, Radha is not named, and the promise concerns future autumn nights rather than an immediate marriage.",
+    "status": "research"
   }
 ]
