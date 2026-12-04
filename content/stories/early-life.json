@@ -1,167 +1,480 @@
 [
   {
-    "id":"prophecy-and-imprisonment",
-    "title":"The Prophecy in Mathura",
-    "subtitle":"A wedding procession becomes the beginning of a tyrant's fear",
-    "lifeStage":"Birth",
-    "summary":"At Devaki and Vasudeva's wedding, a divine warning foretells danger to Kamsa from Devaki's child. Fear turns kinship into imprisonment.",
-    "narrative":[
+    "id": "prophecy-and-imprisonment",
+    "title": "The Prophecy in Mathura",
+    "subtitle": "A wedding procession becomes the beginning of a tyrant's fear",
+    "lifeStage": "Birth",
+    "summary": "At Devaki and Vasudeva's wedding, a divine warning foretells danger to Kamsa from Devaki's child. Fear turns kinship into imprisonment.",
+    "narrative": [
       "The story opens in public celebration. Devaki is being escorted after her marriage to Vasudeva, and Kamsa himself drives the chariot. Then a voice from the sky announces that Devaki's eighth child will be the cause of Kamsa's death.",
       "Kamsa's response is immediate: he turns against his own cousin and raises his hand against her. Vasudeva intervenes with a promise that the children will be surrendered. The promise delays the violence, but it does not end Kamsa's fear.",
       "As the births follow, Kamsa's fear hardens into policy. Devaki and Vasudeva are confined; their children become the objects of a prophecy that Kamsa tries to defeat by cruelty."
     ],
-    "primarySources":[{"id":"bhagavata-10-1","title":"Bhagavata Purana","section":"Canto 10, chapter 1","sourceClass":"primary"},{"id":"vishnu-purana-5-1","title":"Vishnu Purana","section":"Book 5, chapter 1","sourceClass":"parallel"}],
-    "parallelSources":[{"id":"harivamsha-vishnu-parva","title":"Harivamsha","section":"Vishnu-parvan; chapter numbering differs by edition","sourceClass":"parallel"}],
-    "interpretiveNotes":["Do not collapse every version of the prophecy into one exact quotation; wording and narrative detail differ across texts.","The episode is both a dynastic crisis and a study of fear: Kamsa's attempt to control the future becomes the engine of the violence he fears."],
-    "people":["devaki","vasudeva","kamsa"],
-    "places":["mathura"],
-    "themes":["prophecy","fear","tyranny","kinship"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-1",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 1",
+        "sourceClass": "primary"
+      },
+      {
+        "id": "vishnu-purana-5-1",
+        "title": "Vishnu Purana",
+        "section": "Book 5, chapter 1",
+        "sourceClass": "parallel"
+      }
+    ],
+    "parallelSources": [
+      {
+        "id": "harivamsha-vishnu-parva",
+        "title": "Harivamsha",
+        "section": "Vishnu-parvan; chapter numbering differs by edition",
+        "sourceClass": "parallel"
+      }
+    ],
+    "interpretiveNotes": [
+      "Do not collapse every version of the prophecy into one exact quotation; wording and narrative detail differ across texts.",
+      "The episode is both a dynastic crisis and a study of fear: Kamsa's attempt to control the future becomes the engine of the violence he fears."
+    ],
+    "people": [
+      "devaki",
+      "vasudeva",
+      "kamsa"
+    ],
+    "places": [
+      "mathura"
+    ],
+    "themes": [
+      "prophecy",
+      "fear",
+      "tyranny",
+      "kinship"
+    ],
+    "status": "research"
   },
   {
-    "id":"the-seventh-child",
-    "title":"The Child Who Was Drawn Away",
-    "subtitle":"The mystery of Balarama's transfer",
-    "lifeStage":"Birth",
-    "summary":"The seventh pregnancy is transferred from Devaki to Rohini, who lives among the cowherds. The child becomes Balarama, also known as Sankarshana.",
-    "narrative":[
+    "id": "the-seventh-child",
+    "title": "The Child Who Was Drawn Away",
+    "subtitle": "The mystery of Balarama's transfer",
+    "lifeStage": "Birth",
+    "summary": "The seventh pregnancy is transferred from Devaki to Rohini, who lives among the cowherds. The child becomes Balarama, also known as Sankarshana.",
+    "narrative": [
       "After the deaths of Devaki's first six sons, the seventh pregnancy is surrounded by a different kind of mystery. The Bhagavata describes the transfer of the embryo from Devaki to Rohini, another wife of Vasudeva who is living away from the prison.",
       "The child is born to Rohini and becomes Balarama. His name Sankarshana is associated in the tradition with being drawn or transferred. The story binds the Mathura prison to the cowherd settlement before Krishna himself arrives there.",
       "This is not a minor prelude. Balarama's presence in the cowherd world establishes the brotherhood that will shape Krishna's childhood adventures and later life."
     ],
-    "primarySources":[{"id":"bhagavata-10-2","title":"Bhagavata Purana","section":"Canto 10, chapter 2","sourceClass":"primary"},{"id":"vishnu-purana-5-1","title":"Vishnu Purana","section":"Book 5, chapter 1","sourceClass":"parallel"}],
-    "interpretiveNotes":["The Bhagavata attributes the transfer to divine power; later theological commentaries elaborate its metaphysical meaning.","Keep Rohini's role visible. She is not merely a narrative device but Balarama's mother and a central member of the extended household."],
-    "people":["balarama","devaki","rohini","vasudeva","yogamaya"],
-    "places":["mathura","gokula"],
-    "themes":["brotherhood","divine agency","family"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-2",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 2",
+        "sourceClass": "primary"
+      },
+      {
+        "id": "vishnu-purana-5-1",
+        "title": "Vishnu Purana",
+        "section": "Book 5, chapter 1",
+        "sourceClass": "parallel"
+      }
+    ],
+    "interpretiveNotes": [
+      "The Bhagavata attributes the transfer to divine power; later theological commentaries elaborate its metaphysical meaning.",
+      "Keep Rohini's role visible. She is not merely a narrative device but Balarama's mother and a central member of the extended household."
+    ],
+    "people": [
+      "balarama",
+      "devaki",
+      "rohini",
+      "vasudeva",
+      "yogamaya"
+    ],
+    "places": [
+      "mathura",
+      "gokula"
+    ],
+    "themes": [
+      "brotherhood",
+      "divine agency",
+      "family"
+    ],
+    "status": "research"
   },
   {
-    "id":"birth-in-the-prison",
-    "title":"The Night Krishna Appeared",
-    "subtitle":"A child born into chains, revealed in divine form",
-    "lifeStage":"Birth",
-    "summary":"Krishna appears to Devaki and Vasudeva in the prison at Mathura. The Bhagavata first describes a four-armed divine form before the parents ask him to assume an infant's appearance.",
-    "narrative":[
+    "id": "birth-in-the-prison",
+    "title": "The Night Krishna Appeared",
+    "subtitle": "A child born into chains, revealed in divine form",
+    "lifeStage": "Birth",
+    "summary": "Krishna appears to Devaki and Vasudeva in the prison at Mathura. The Bhagavata first describes a four-armed divine form before the parents ask him to assume an infant's appearance.",
+    "narrative": [
       "The prison is the setting for a birth that the text refuses to describe as ordinary. The Bhagavata presents the arrival of Krishna in a radiant, four-armed form, bearing the emblems associated with Vishnu.",
       "Devaki and Vasudeva recognise the divine significance of the child and offer prayers. Yet their response is also parental: they fear what Kamsa will do if he sees the extraordinary form. They ask the Lord to assume the appearance of a human infant.",
       "The divine revelation therefore moves directly into vulnerability. The child who has appeared in splendour is now to be carried through the night by a father trying to protect him."
     ],
-    "primarySources":[{"id":"bhagavata-10-3","title":"Bhagavata Purana","section":"Canto 10, chapter 3","sourceClass":"primary"},{"id":"vishnu-purana-5-3","title":"Vishnu Purana","section":"Book 5, chapter 3","sourceClass":"parallel"}],
-    "interpretiveNotes":["The Sanskrit verb used in the Bhagavata is often translated as 'appeared' or 'manifested'; translations should be attributed rather than treated as interchangeable.","The four-armed vision and the infant form are both essential to the episode's theology."],
-    "people":["krishna","devaki","vasudeva"],
-    "places":["mathura"],
-    "themes":["avatar","divinity","parental love","fear"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-3",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 3",
+        "sourceClass": "primary"
+      },
+      {
+        "id": "vishnu-purana-5-3",
+        "title": "Vishnu Purana",
+        "section": "Book 5, chapter 3",
+        "sourceClass": "parallel"
+      }
+    ],
+    "interpretiveNotes": [
+      "The Sanskrit verb used in the Bhagavata is often translated as 'appeared' or 'manifested'; translations should be attributed rather than treated as interchangeable.",
+      "The four-armed vision and the infant form are both essential to the episode's theology."
+    ],
+    "people": [
+      "krishna",
+      "devaki",
+      "vasudeva"
+    ],
+    "places": [
+      "mathura"
+    ],
+    "themes": [
+      "avatar",
+      "divinity",
+      "parental love",
+      "fear"
+    ],
+    "status": "research"
   },
   {
-    "id":"crossing-the-yamuna",
-    "title":"Across the Yamuna",
-    "subtitle":"Vasudeva carries the child into the cowherd world",
-    "lifeStage":"Birth",
-    "summary":"The prison barriers fall away and Vasudeva carries the infant to Gokula, where he exchanges the child with the newborn daughter of Yashoda.",
-    "narrative":[
+    "id": "crossing-the-yamuna",
+    "title": "Across the Yamuna",
+    "subtitle": "Vasudeva carries the child into the cowherd world",
+    "lifeStage": "Birth",
+    "summary": "The prison barriers fall away and Vasudeva carries the infant to Gokula, where he exchanges the child with the newborn daughter of Yashoda.",
+    "narrative": [
       "The Bhagavata describes the prison guards falling asleep and the doors opening. Vasudeva takes the child and sets out through the night toward the settlement where Nanda and Yashoda live.",
       "The crossing of the Yamuna is remembered as one of the defining images of Krishna's birth. The father carries the child away from the palace and prison world and into the household of cowherds.",
       "At Nanda's home, Vasudeva exchanges the infant with the newborn daughter of Yashoda and returns to the prison. When Kamsa comes to kill the child he believes to be Devaki's eighth, the girl slips from his grasp and reveals a divine warning."
     ],
-    "primarySources":[{"id":"bhagavata-10-3-4","title":"Bhagavata Purana","section":"Canto 10, chapters 3–4","sourceClass":"primary"}],
-    "parallelSources":[{"id":"vishnu-purana-5-3","title":"Vishnu Purana","section":"Book 5, chapter 3","sourceClass":"parallel"},{"id":"harivamsha-vishnu-parva","title":"Harivamsha","section":"Vishnu-parvan; chapter numbering differs by edition","sourceClass":"parallel"}],
-    "interpretiveNotes":["Popular retellings often add dramatic details about the river parting or Shesha sheltering the child. Each detail must be checked against the specific text and translation before being attributed to the Bhagavata.","The exchange narrative involves Yogamaya and the newborn daughter; traditions differ in how they identify and explain her."],
-    "people":["krishna","vasudeva","yashoda","nanda","yogamaya","kamsa"],
-    "places":["mathura","yamuna","gokula"],
-    "themes":["protection","divine intervention","parenthood","journey"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-3-4",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapters 3–4",
+        "sourceClass": "primary"
+      }
+    ],
+    "parallelSources": [
+      {
+        "id": "vishnu-purana-5-3",
+        "title": "Vishnu Purana",
+        "section": "Book 5, chapter 3",
+        "sourceClass": "parallel"
+      },
+      {
+        "id": "harivamsha-vishnu-parva",
+        "title": "Harivamsha",
+        "section": "Vishnu-parvan; chapter numbering differs by edition",
+        "sourceClass": "parallel"
+      }
+    ],
+    "interpretiveNotes": [
+      "Popular retellings often add dramatic details about the river parting or Shesha sheltering the child. Each detail must be checked against the specific text and translation before being attributed to the Bhagavata.",
+      "The exchange narrative involves Yogamaya and the newborn daughter; traditions differ in how they identify and explain her."
+    ],
+    "people": [
+      "krishna",
+      "vasudeva",
+      "yashoda",
+      "nanda",
+      "yogamaya",
+      "kamsa"
+    ],
+    "places": [
+      "mathura",
+      "yamuna",
+      "gokula"
+    ],
+    "themes": [
+      "protection",
+      "divine intervention",
+      "parenthood",
+      "journey"
+    ],
+    "status": "research"
   },
   {
-    "id":"nandotsava",
-    "title":"The Festival at Nanda's House",
-    "subtitle":"A hidden child becomes the joy of a village",
-    "lifeStage":"Gokula",
-    "summary":"Nanda celebrates the birth of his son with gifts, ritual generosity and communal festivity. The prison-born child enters the rhythms of cowherd life.",
-    "narrative":[
+    "id": "nandotsava",
+    "title": "The Festival at Nanda's House",
+    "subtitle": "A hidden child becomes the joy of a village",
+    "lifeStage": "Gokula",
+    "summary": "Nanda celebrates the birth of his son with gifts, ritual generosity and communal festivity. The prison-born child enters the rhythms of cowherd life.",
+    "narrative": [
       "The morning after the birth, Gokula is transformed by celebration. Nanda gives gifts and honours the learned guests; the cowherd community gathers in joy.",
       "The contrast is striking. In Mathura, a king is consumed by fear of a child he cannot find. In Gokula, a household and village welcome a child without knowing the danger that surrounds him.",
       "This celebration gives the story its pastoral centre. Krishna's childhood will unfold not in a royal court but among people whose affection is immediate, practical and intimate."
     ],
-    "primarySources":[{"id":"bhagavata-10-5","title":"Bhagavata Purana","section":"Canto 10, chapter 5","sourceClass":"primary"}],
-    "interpretiveNotes":["Festival customs associated with Nandotsava vary regionally; distinguish the text's description from later ritual practice.","The identity and knowledge of the adults around the infant should not be over-specified beyond what the chosen source says."],
-    "people":["krishna","nanda","yashoda","gopas","gopis"],
-    "places":["gokula"],
-    "themes":["community","celebration","parenthood","pastoral life"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-5",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 5",
+        "sourceClass": "primary"
+      }
+    ],
+    "interpretiveNotes": [
+      "Festival customs associated with Nandotsava vary regionally; distinguish the text's description from later ritual practice.",
+      "The identity and knowledge of the adults around the infant should not be over-specified beyond what the chosen source says."
+    ],
+    "people": [
+      "krishna",
+      "nanda",
+      "yashoda",
+      "gopas",
+      "gopis"
+    ],
+    "places": [
+      "gokula"
+    ],
+    "themes": [
+      "community",
+      "celebration",
+      "parenthood",
+      "pastoral life"
+    ],
+    "status": "research"
   },
   {
-    "id":"putana",
-    "title":"Putana Comes to Gokula",
-    "subtitle":"A threat enters the nursery in the guise of a nurse",
-    "lifeStage":"Gokula",
-    "summary":"Putana approaches the infant Krishna disguised as a beautiful woman and attempts to kill him with poisoned milk. The Bhagavata gives the episode a striking theological resolution.",
-    "narrative":[
+    "id": "putana",
+    "title": "Putana Comes to Gokula",
+    "subtitle": "A threat enters the nursery in the guise of a nurse",
+    "lifeStage": "Gokula",
+    "summary": "Putana approaches the infant Krishna disguised as a beautiful woman and attempts to kill him with poisoned milk. The Bhagavata gives the episode a striking theological resolution.",
+    "narrative": [
       "Kamsa's danger reaches the cowherd settlement through agents sent to kill the child. Putana arrives in a form that invites trust: she appears as a beautiful woman and takes the infant into her arms.",
       "Her intention is lethal. She has poisoned her breast, but Krishna draws out her life as he nurses. Her enormous body falls, revealing the violence concealed beneath the appearance of maternal care.",
       "The Bhagavata then complicates the episode. Putana receives a remarkable spiritual destiny because she offered the child the semblance of a mother's service, even though her intention was murderous. The story refuses a simple moral category."
     ],
-    "primarySources":[{"id":"bhagavata-10-6","title":"Bhagavata Purana","section":"Canto 10, chapter 6","sourceClass":"primary"}],
-    "parallelSources":[{"id":"vishnu-purana-5-5","title":"Vishnu Purana","section":"Book 5, chapter 5","sourceClass":"parallel"}],
-    "interpretiveNotes":["The theological claim about Putana's destiny belongs to the Bhagavata's devotional framing; explain it rather than turning it into a generic rule about intention.","Some later traditions emphasise Putana's former birth or karmic history; include only with a named source."],
-    "people":["krishna","putana","yashoda","nanda"],
-    "places":["gokula"],
-    "themes":["danger","maternal imagery","grace","ambiguous intention"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-6",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 6",
+        "sourceClass": "primary"
+      }
+    ],
+    "parallelSources": [
+      {
+        "id": "vishnu-purana-5-5",
+        "title": "Vishnu Purana",
+        "section": "Book 5, chapter 5",
+        "sourceClass": "parallel"
+      }
+    ],
+    "interpretiveNotes": [
+      "The theological claim about Putana's destiny belongs to the Bhagavata's devotional framing; explain it rather than turning it into a generic rule about intention.",
+      "Some later traditions emphasise Putana's former birth or karmic history; include only with a named source."
+    ],
+    "people": [
+      "krishna",
+      "putana",
+      "yashoda",
+      "nanda"
+    ],
+    "places": [
+      "gokula"
+    ],
+    "themes": [
+      "danger",
+      "maternal imagery",
+      "grace",
+      "ambiguous intention"
+    ],
+    "status": "research"
   },
   {
-    "id":"yashoda-universal-form",
-    "title":"The Universe in His Mouth",
-    "subtitle":"A mother sees more than a child should contain",
-    "lifeStage":"Gokula",
-    "summary":"After Krishna is accused of eating mud, Yashoda asks him to open his mouth and sees the cosmos within it.",
-    "narrative":[
+    "id": "yashoda-universal-form",
+    "title": "The Universe in His Mouth",
+    "subtitle": "A mother sees more than a child should contain",
+    "lifeStage": "Gokula",
+    "summary": "After Krishna is accused of eating mud, Yashoda asks him to open his mouth and sees the cosmos within it.",
+    "narrative": [
       "A familiar domestic complaint brings the cosmic mystery into Yashoda's hands: Krishna has been accused of eating mud. She asks him to open his mouth so she can see for herself.",
       "Inside, she beholds the universe — its worlds, beings and cosmic order — and even sees herself within the vision. The child she is holding contains the world in which she lives.",
       "The revelation does not end their relationship. The Bhagavata describes divine bewilderment or covering that allows Yashoda's maternal affection to resume. The cosmic vision is real, but it does not erase the intimacy of mother and child."
     ],
-    "primarySources":[{"id":"bhagavata-10-8","title":"Bhagavata Purana","section":"Canto 10, chapter 8","sourceClass":"primary"}],
-    "interpretiveNotes":["The Bhagavata contains more than one mouth-related episode: the universal vision after the mud accusation is in 10.8; do not conflate it with other childhood motifs.","The episode is a key example of vatsalya-bhava in later devotional theology, but the theological label should be attributed to the tradition using it."],
-    "people":["krishna","yashoda","balarama"],
-    "places":["gokula"],
-    "themes":["motherhood","cosmic vision","divine play","intimacy"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-8",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 8",
+        "sourceClass": "primary"
+      }
+    ],
+    "interpretiveNotes": [
+      "The Bhagavata contains more than one mouth-related episode: the universal vision after the mud accusation is in 10.8; do not conflate it with other childhood motifs.",
+      "The episode is a key example of vatsalya-bhava in later devotional theology, but the theological label should be attributed to the tradition using it."
+    ],
+    "people": [
+      "krishna",
+      "yashoda",
+      "balarama"
+    ],
+    "places": [
+      "gokula"
+    ],
+    "themes": [
+      "motherhood",
+      "cosmic vision",
+      "divine play",
+      "intimacy"
+    ],
+    "status": "research"
   },
   {
-    "id":"damodara",
-    "title":"The Lord Bound by a Mother",
-    "subtitle":"The rope that was always two fingers short",
-    "lifeStage":"Gokula",
-    "summary":"After Krishna's butter mischief, Yashoda tries to bind him to a mortar. The rope repeatedly falls short until her effort and Krishna's grace meet.",
-    "narrative":[
+    "id": "damodara",
+    "title": "The Lord Bound by a Mother",
+    "subtitle": "The rope that was always two fingers short",
+    "lifeStage": "Gokula",
+    "summary": "After Krishna's butter mischief, Yashoda tries to bind him to a mortar. The rope repeatedly falls short until her effort and Krishna's grace meet.",
+    "narrative": [
       "Yashoda's attempt to discipline Krishna begins with an ordinary domestic frustration: butter has been stolen, pots have been broken and the child has been caught in mischief.",
       "She gathers rope to bind him, but each length proves just a little too short. The scene turns into a contest between a mother's determination and a child whose nature exceeds every measure.",
       "At last, when her effort has become complete, Krishna allows himself to be bound. The Bhagavata's devotional force lies in this reversal: the immeasurable becomes reachable through love, not force."
     ],
-    "primarySources":[{"id":"bhagavata-10-9","title":"Bhagavata Purana","section":"Canto 10, chapter 9","sourceClass":"primary"}],
-    "interpretiveNotes":["The 'two fingers' symbolism is especially prominent in later devotional commentary; attribute the explanation to the commentator or tradition rather than presenting it as an explicit statement of the narrative text.","The Damodara name and festival traditions should be linked to their own textual and ritual histories."],
-    "people":["krishna","yashoda"],
-    "places":["gokula"],
-    "themes":["love","humility","divine play","parenthood"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-9",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 9",
+        "sourceClass": "primary"
+      }
+    ],
+    "interpretiveNotes": [
+      "The 'two fingers' symbolism is especially prominent in later devotional commentary; attribute the explanation to the commentator or tradition rather than presenting it as an explicit statement of the narrative text.",
+      "The Damodara name and festival traditions should be linked to their own textual and ritual histories."
+    ],
+    "people": [
+      "krishna",
+      "yashoda"
+    ],
+    "places": [
+      "gokula"
+    ],
+    "themes": [
+      "love",
+      "humility",
+      "divine play",
+      "parenthood"
+    ],
+    "status": "research"
   },
   {
-    "id":"twin-arjuna-trees",
-    "title":"The Two Arjuna Trees",
-    "subtitle":"A mortar, two trees and the liberation of Nalakuvara and Manigriva",
-    "lifeStage":"Gokula",
-    "summary":"Still bound to the mortar, Krishna drags it between two trees and uproots them, releasing the celestial beings Nalakuvara and Manigriva from their curse.",
-    "narrative":[
+    "id": "twin-arjuna-trees",
+    "title": "The Two Arjuna Trees",
+    "subtitle": "A mortar, two trees and the liberation of Nalakuvara and Manigriva",
+    "lifeStage": "Gokula",
+    "summary": "Still bound to the mortar, Krishna drags it between two trees and uproots them, releasing the celestial beings Nalakuvara and Manigriva from their curse.",
+    "narrative": [
       "After Yashoda binds Krishna to the mortar, the child crawls and pulls it behind him. The mortar catches between two arjuna trees and Krishna continues until the trees crash to the ground.",
       "From the fallen trees emerge Nalakuvara and Manigriva, sons of Kubera, who had been cursed by the sage Narada. Their release turns a scene of childhood mischief into a story about arrogance, correction and grace.",
       "The episode ends with their praise and departure. The child who was bound by his mother has freed beings trapped by their own past conduct."
     ],
-    "primarySources":[{"id":"bhagavata-10-10","title":"Bhagavata Purana","section":"Canto 10, chapter 10","sourceClass":"primary"}],
-    "interpretiveNotes":["The curse narrative is told in the preceding context; retain Narada's role and the reason for the curse rather than reducing it to a random punishment.","The trees are often called Yamala-Arjuna; transliteration and naming conventions vary."],
-    "people":["krishna","nalakuvara","manigriva","narada","yashoda"],
-    "places":["gokula"],
-    "themes":["liberation","humility","grace","divine play"],
-    "status":"research"
+    "primarySources": [
+      {
+        "id": "bhagavata-10-10",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 10",
+        "sourceClass": "primary"
+      }
+    ],
+    "interpretiveNotes": [
+      "The curse narrative is told in the preceding context; retain Narada's role and the reason for the curse rather than reducing it to a random punishment.",
+      "The trees are often called Yamala-Arjuna; transliteration and naming conventions vary."
+    ],
+    "people": [
+      "krishna",
+      "nalakuvara",
+      "manigriva",
+      "narada",
+      "yashoda"
+    ],
+    "places": [
+      "gokula"
+    ],
+    "themes": [
+      "liberation",
+      "humility",
+      "grace",
+      "divine play"
+    ],
+    "status": "research"
+  },
+  {
+    "id": "dhenukasura-talavana",
+    "title": "Dhenukasura and the Talavana Forest",
+    "subtitle": "Balarama frees a forbidden forest and its fruit",
+    "lifeStage": "Vrindavan",
+    "summary": "When the cowherd boys ask for the fragrant palm fruits of Talavana, Balarama confronts Dhenuka, a donkey-shaped demon who terrorises the forest, and Krishna and Balarama defeat his companions.",
+    "narrative": [
+      "During the brothers’ cowherd years, Śrīdāmā, Subala, Stoka-kṛṣṇa and other companions tell Krishna and Balarama about Talavana, a palm forest whose ripe fruits are left untouched because Dhenuka and his donkey-form companions make the place terrifying. The boys ask the brothers to bring them the fruit.",
+      "Krishna and Balarama laugh and go with their friends. Balarama enters first and shakes the palm trees, causing the fruit to fall. The noise draws Dhenuka, who charges Balarama and kicks him with his hind legs.",
+      "Balarama catches Dhenuka by the legs, whirls him around and throws him into a tall palm tree. The impact kills the demon and shakes neighbouring trees. Dhenuka’s companions then attack; Krishna and Balarama defeat them.",
+      "With the threat removed, the forest’s fruit is available to the cowherd community. The brothers return to Vraja, where Yashoda and Rohini welcome and care for them."
+    ],
+    "primarySources": [
+      {
+        "id": "bhagavata-10-15",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 15, especially verses 20–36",
+        "sourceClass": "primary",
+        "url": "https://vedabase.io/en/library/sb/10/15/"
+      },
+      {
+        "id": "bhagavata-10-15-20-36",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, verses 20–36: the request, Dhenuka’s attack and the defeat of the donkey demons",
+        "sourceClass": "primary",
+        "url": "https://vedabase.net/sb/10/15/index.htm"
+      }
+    ],
+    "parallelSources": [
+      {
+        "id": "vishnu-purana-book-5",
+        "title": "Vishnu Purana",
+        "section": "Book 5; compare the Dhenuka episode in the Krishna narrative",
+        "sourceClass": "parallel"
+      }
+    ],
+    "interpretiveNotes": [
+      "Balarama is the principal slayer of Dhenuka. Krishna participates in defeating the remaining donkey demons; do not attribute Dhenuka’s killing to Krishna.",
+      "The boys’ request is motivated by the fragrance and abundance of the fruit, and by their wish to enjoy it together. The episode is rooted in friendship and shared pastoral life.",
+      "The Bhagavata presents Talavana as a forest made inaccessible by violence and fear. Reading the episode as a story of restoring communal access to resources is an interpretive reading, not an explicit allegorical explanation in the text.",
+      "Later devotional readings sometimes interpret the donkey form as ignorance or stubbornness. Label this as commentary or symbolism rather than the Bhagavata’s stated meaning.",
+      "The exact geographical identification of the ancient Talavana should not be treated as settled solely from later pilgrimage traditions."
+    ],
+    "people": [
+      "krishna",
+      "balarama",
+      "dhenukasura",
+      "shridama",
+      "subala",
+      "stoka-krishna",
+      "yashoda",
+      "rohini"
+    ],
+    "places": [
+      "talavana",
+      "vrindavan",
+      "vraja"
+    ],
+    "themes": [
+      "friendship",
+      "balarama",
+      "protection",
+      "pastoral-life",
+      "community"
+    ],
+    "confidenceNote": "The narrative is well-attested in Bhagavata Purana 10.15.20–36. Specific modern identifications of Talavana and allegorical readings of Dhenuka require separate sourcing.",
+    "status": "research"
   }
 ]
