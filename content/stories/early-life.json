@@ -594,5 +594,70 @@
     ],
     "confidenceNote": "The episode is directly narrated in Bhagavata Purana 10.19.1–16. The distinction from the earlier forest fire in 10.17 is explicit in the sequence and circumstances; modern geographical identifications of Muñjāraṇya and Bhāṇḍīra require separate sourcing.",
     "status": "research"
+  },
+  {
+    "id": "venu-gita",
+    "title": "The Venu-gita: The Song of Krishna’s Flute",
+    "subtitle": "When the forest, its creatures and the gopis become listeners",
+    "lifeStage": "Vrindavan",
+    "summary": "As Krishna enters the autumnal forest with Balarama, the cowherd boys and the cattle, he plays his flute. The gopis describe how its music captivates every part of Vrindavan—from the cows and birds to the rivers, clouds and Govardhana Hill—and become absorbed in remembering him.",
+    "narrative": [
+      "The Bhagavata sets the scene in an autumnal Vrindavan. The waters are clear, the breeze carries the fragrance of lotuses, and flowering trees hum with bees while flocks of birds fill the groves with sound. Krishna enters the forest with Balarama, the cowherd boys and the cattle. As he tends the herd, he raises his flute and begins to play.",
+      "The sound reaches the young women of Vraja. Some begin speaking privately with their closest friends about Krishna, but remembering his beauty and pastimes overwhelms them. They embrace one another and try to describe what they hear and see. The chapter is therefore not simply a report of Krishna playing music: it is the gopis’ poetic response to the sound and to the beloved who produces it.",
+      "They first describe Krishna and Balarama entering the forest like the finest dancers on a stage. Krishna wears a peacock feather, blue karṇikāra flowers, a yellow garment and a forest garland; the boys sing his praises as he fills the flute with the nectar of his lips. The gopis then wonder what extraordinary merit the flute must have earned to receive that intimate contact. They imagine the bamboo trees as its joyful relatives and the river that nourished the bamboo as its mother, blooming with signs of ecstatic delight.",
+      "The gopis look outward and find that the whole landscape seems to answer the music. Peacocks dance, while creatures on the hills become still. Male and female deer approach Krishna with affectionate glances. The wives of the gods, hearing the melody from their aerial journeys, become bewildered. The cows drink the sound through their raised ears; calves freeze with milk still in their mouths, tears in their eyes and Krishna held within their hearts.",
+      "Birds settle on branches and listen with closed eyes, like sages absorbed in meditation. Rivers interrupt their flow and reach toward Krishna with wave-like arms, offering lotus flowers. A cloud spreads above Krishna and Balarama as a parasol, showering them with droplets like flowers. The gopis then describe the Pulinda women, who find saffron-coloured marks on the grass—traces associated in the verse with the feet of Krishna’s beloveds—and use the powder to soothe their longing.",
+      "Their praise culminates in Govardhana Hill, which they call the best among the Lord’s devotees. The hill serves Krishna, Balarama, the cows and the cowherd boys with water, soft grass, caves, fruits, flowers and roots; its joy is expressed through the touch of their feet. The gopis finally marvel that the flute’s sweet notes can still the moving beings and make the trees tremble with delight. As they continue recounting Krishna’s forest pastimes to one another, they become wholly absorbed in thoughts of him."
+    ],
+    "primarySources": [
+      {
+        "id": "bhagavata-10-21",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 21, verses 1–20 (Venu-gita)",
+        "sourceClass": "primary",
+        "url": "https://vedabase.net/sb/10/21/index.htm"
+      },
+      {
+        "id": "bhagavata-10-21-sanskrit",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 21; Sanskrit text",
+        "sourceClass": "primary",
+        "url": "https://sanskritdocuments.org/doc_giitaa/veNugIta.html"
+      }
+    ],
+    "parallelSources": [],
+    "interpretiveNotes": [
+      "The chapter’s speaker is Śukadeva, but most of its central verses are the gopis’ speech to one another. Preserve this frame: the gopis interpret the world through the effect Krishna’s flute has on them; the text is not presenting a detached zoological account of animal behaviour.",
+      "The flute is praised as an apparently privileged recipient of Krishna’s lip-nectar. The gopis’ envy is affectionate and poetic: they imagine the bamboo lineage and the river-mother rejoicing. Later Gauḍīya commentaries develop this imagery through devotional-emotional categories; label those explanations as commentary rather than as additional plot.",
+      "The Pulinda women episode in verse 17 refers to reddish kuṅkuma on the grass, associated in the verse with the breasts of Krishna’s beloveds and transferred to his feet. The verse does not name Radha. Do not insert Radha’s name into the primary narrative as though it appears in Bhagavata 10.21; later traditions identify and elaborate the beloved through their own interpretive frameworks.",
+      "Verse 18 calls Govardhana the best among devotees because it serves Krishna and Balarama materially and joyfully. This is a striking early devotional praise of Govardhana, but it should not be conflated with the later Govardhana-lifting narrative in chapters 24–27.",
+      "The opening explicitly describes autumn. Verse 16 describes the cloud shading Krishna and Balarama from the sun; translations and commentaries differ in how they render the heat. Avoid using that single image to relocate the whole episode to a different season.",
+      "The gopis’ descriptions of deer, birds, rivers, clouds and trees are poetic personification and devotional perception. They are not claims that these beings speak in human language.",
+      "The chapter does not give a technical account of the instrument’s construction, musical scale, melody or exact tune. Do not invent a raga, musical notation or a single definitive flute design from the verses."
+    ],
+    "people": [
+      "krishna",
+      "balarama",
+      "gopis",
+      "cowherd-boys",
+      "pulinda-women"
+    ],
+    "places": [
+      "vrindavan",
+      "vraja",
+      "govardhana",
+      "yamuna"
+    ],
+    "themes": [
+      "venu-gita",
+      "flute",
+      "longing",
+      "devotional-poetry",
+      "nature",
+      "govardhana",
+      "gopis"
+    ],
+    "confidenceNote": "The full twenty-verse Venu-gita is Bhagavata Purana 10.21. The narrative and its imagery are directly grounded in that chapter. Radha is not named in the chapter; identifying the unnamed beloved or the Pulinda verse specifically with Radha belongs to later interpretive traditions and must be attributed.",
+    "status": "research"
   }
 ]
