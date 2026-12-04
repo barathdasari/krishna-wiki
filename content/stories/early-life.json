@@ -542,5 +542,57 @@
     ],
     "confidenceNote": "The Bhagavata account is Canto 10, chapter 18. The cosmic reminder from Krishna belongs to the Vishnu Purana's parallel telling and must not be silently merged into the Bhagavata narrative.",
     "status": "research"
+  },
+  {
+    "id": "second-forest-fire-munjaranya",
+    "title": "Krishna Swallows the Forest Fire",
+    "subtitle": "The rescue at Muñjāraṇya",
+    "lifeStage": "Vrindavan",
+    "summary": "When the cows stray into the Muñjāraṇya cane forest, Krishna, Balarama and the cowherd boys find themselves surrounded by a blazing fire. Krishna asks them to close their eyes, swallows the conflagration and brings them safely to the Bhāṇḍīra tree.",
+    "narrative": [
+      "While the cowherd boys are absorbed in play, the cows, goats and buffalo wander away in search of grass and enter a dense cane forest. The animals become thirsty and distressed. When Krishna, Balarama and their companions notice that the herd is missing, they search for its trail, following hoofprints and the grass broken by the animals’ hooves and teeth.",
+      "The boys find the cattle in the Muñjā forest. Krishna calls the animals by name in a voice compared to rolling thunder, and they answer joyfully. But as the group prepares to return, a terrible forest fire suddenly rises around them. Flames and wind threaten both the boys and the herd, leaving them with no apparent escape.",
+      "The boys turn to Krishna and Balarama for protection. They appeal to Krishna as their powerful friend and lord, asking him to save those who have taken shelter in him. Krishna tells them simply to close their eyes and not be afraid.",
+      "When they obey, Krishna swallows the terrible fire and saves them. On opening their eyes, the boys discover that they and the cattle are safe and have been brought back to the Bhāṇḍīra tree. They are astonished by what they have witnessed and begin to think that Krishna must be a divine being.",
+      "Late in the afternoon, Krishna and Balarama lead the cattle home. Krishna plays his flute as the cowherd boys sing his praises. The chapter closes with the gopīs' joy at seeing Govinda return; even a moment apart had seemed to them like a hundred ages."
+    ],
+    "primarySources": [
+      {
+        "id": "bhagavata-10-19",
+        "title": "Bhagavata Purana",
+        "section": "Canto 10, chapter 19, especially verses 1–16",
+        "sourceClass": "primary",
+        "url": "https://vedabase.io/en/library/sb/10/19/"
+      }
+    ],
+    "parallelSources": [],
+    "interpretiveNotes": [
+      "This is the second forest-fire episode in the Bhagavata's childhood narrative. The first occurs in 10.17.20–25, after Kaliya's defeat, when Vraja residents and cattle are threatened at night near the Yamuna. Do not merge the two events: 10.19 concerns the cowherd boys and cattle in the Muñjāraṇya forest.",
+      "The text says that Krishna swallows the fire and that the group is found at the Bhāṇḍīra tree. It does not require the popular embellishments sometimes added in retellings; keep the narrative close to the verses.",
+      "The chapter names Muñjāraṇya / the Muñjā forest and Bhāṇḍīra. Later attempts to identify these places on the modern landscape should be attributed to their specific pilgrimage or commentary sources rather than presented as settled ancient geography.",
+      "The boys' conclusion that Krishna must be a divine being is explicitly part of the chapter. It is important that this recognition does not end their friendship or pastoral life: the chapter immediately returns to the ordinary journey home and Krishna's flute.",
+      "The rescue can be read devotionally as protection of those who take refuge in Krishna, since the boys explicitly appeal to him as their shelter. Keep that reading tied to their speech in verses 9–10 rather than adding an unrelated allegory."
+    ],
+    "people": [
+      "krishna",
+      "balarama",
+      "cowherd-boys",
+      "gopis"
+    ],
+    "places": [
+      "munjaranya",
+      "bhandira",
+      "vrindavan",
+      "vraja"
+    ],
+    "themes": [
+      "protection",
+      "shelter",
+      "friendship",
+      "divine-power",
+      "pastoral-life"
+    ],
+    "confidenceNote": "The episode is directly narrated in Bhagavata Purana 10.19.1–16. The distinction from the earlier forest fire in 10.17 is explicit in the sequence and circumstances; modern geographical identifications of Muñjāraṇya and Bhāṇḍīra require separate sourcing.",
+    "status": "research"
   }
 ]
